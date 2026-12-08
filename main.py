@@ -13,6 +13,9 @@ ENTRY = "Post one weekly badge quest on every profile that only daily check-ins 
 OUT_DIR = "/output"
 OUT_PATH = "/output/entry.txt"
 
+# Competition gate: the entry must be one sentence of 1-240 characters.
+assert 1 <= len(ENTRY) <= 240, "entry outside the 1-240 character gate"
+
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
